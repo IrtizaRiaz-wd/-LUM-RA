@@ -1,0 +1,22 @@
+:root{--ivory:#FAF8F3;--cream:#F0E9DD;--sage:#A7AD91;--olive:#41483A;--blush:#E8CFCB;--ink:#282824;--serif:"Cormorant Garamond",Georgia,serif;--sans:"Jost",system-ui,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--ivory);color:var(--ink);font:400 1.05rem/1.7 var(--sans)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;color:var(--olive);line-height:1.1}
+h1{font-size:clamp(2.6rem,6vw,4.6rem)}h2{font-size:clamp(2rem,4vw,2.8rem)}h3{font-size:1.5rem}
+a{color:var(--olive)}:focus-visible{outline:3px solid var(--olive);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--olive);color:#fff;padding:.5rem 1rem;z-index:2000}
+.navbar{background:rgba(250,248,243,.96);border-bottom:1px solid var(--cream)}
+.navbar-brand{font:600 1.7rem var(--serif);letter-spacing:.2em;color:var(--olive)}
+.nav-link{color:var(--ink);border-bottom:2px solid transparent;padding:.4rem .2rem!important;margin:0 .6rem}
+.nav-link:hover,.nav-link.active{color:var(--olive);border-color:var(--sage)}
+.btn-olive{background:var(--olive);color:var(--ivory);border-radius:999px;padding:.75rem 1.7rem;border:1.5px solid var(--olive)}.btn-olive:hover{background:var(--ink);color:#fff}
+.btn-line{border:1.5px solid var(--olive);color:var(--olive);border-radius:999px;padding:.75rem 1.7rem}.btn-line:hover{background:var(--olive);color:var(--ivory)}
+section{padding:clamp(3.5rem,8vw,6rem) 0}.alt{background:var(--cream)}
+.hero{padding:clamp(2rem,5vw,4rem) 0}.hero .lead{font-size:1.2rem;max-width:34rem}
+.hero-img{border-radius:18px 18px 50% 50%/18px 18px 24% 24%;width:100%;height:auto;max-height:560px;object-fit:cover}
+.feature{background:#fff;border-radius:18px;padding:1.2rem;height:100%}.feature img{border-radius:12px;width:100%;height:auto;margin-bottom:1rem}.feature p{margin:0}
+.about-img{border-radius:18px;width:100%;height:auto}
+.err{color:#9b2c2c;font-size:.9rem;min-height:1.3em;margin:.2rem 0 0}.form-control{border:1.5px solid var(--sage);border-radius:12px;padding:.7rem .9rem}.form-control[aria-invalid=true]{border-color:#9b2c2c}
+footer{background:var(--olive);color:var(--cream);padding:2.5rem 0}footer a{color:var(--cream)}
+@media(max-width:991px){.navbar-collapse{padding-bottom:1rem}.nav-link{margin:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
